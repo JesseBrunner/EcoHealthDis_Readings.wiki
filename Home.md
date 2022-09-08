@@ -5,6 +5,8 @@ This repository holds the readings for Bio 370: Ecology of Health and Disease ta
 * [Dose dependence: nutrients & toxins](https://github.com/JesseBrunner/EcoHealthDis_Readings/blob/master/Dose_Nutrients.pdf)
 * [Carbon as the common currency of life](https://github.com/JesseBrunner/EcoHealthDis_Readings/blob/master/FollowC.pdf)
 * [Efficiency in the Carbon cycle](https://github.com/JesseBrunner/EcoHealthDis_Readings/blob/master/FlowC.pdf) 
+* [Organisms as sacks of chemical reactions](https://github.com/JesseBrunner/EcoHealthDis_Readings/blob/master/ChemicalReactions.pdf)
+* [The Prominence of temperature in biology](https://github.com/JesseBrunner/EcoHealthDis_Readings/blob/master/ProminanceOfTemp.pdf)
 * [The power of exponential growth](https://github.com/JesseBrunner/EcoHealthDis_Readings/blob/master/ExponentialGrowth.pdf) 
 * [Population growth and why we create models](https://github.com/JesseBrunner/EcoHealthDis_Readings/blob/master/PopGrowth_Models.pdf) 
 * [Why (model) predictions fail](https://github.com/JesseBrunner/EcoHealthDis_Readings/blob/master/Model_Fail.pdf)  
